@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="SoftwarePros — we build websites for local service businesses">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05070f"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0e7490"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="20%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#glow)"/>
+
+  <!-- orbit accent -->
+  <g transform="translate(1010 170)" opacity="0.85">
+    <ellipse rx="120" ry="48" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.45" transform="rotate(-20)"/>
+    <ellipse rx="120" ry="48" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.30" transform="rotate(35)"/>
+    <circle r="30" fill="url(#accent)" opacity="0.25"/>
+    <circle r="10" fill="#22d3ee"/>
+  </g>
+
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="80" y="120" font-size="22" font-weight="600" fill="#22d3ee" letter-spacing="4">WE BUILD ON AUTOPILOT</text>
+    <text x="78" y="196" font-size="74" font-weight="800" fill="#ffffff" letter-spacing="-1.5">Software<tspan fill="#22d3ee">Pros</tspan></text>
+    <text x="82" y="244" font-size="25" font-weight="500" fill="#dbeafe" opacity="0.92">Websites for plumbers, electricians, handymen &amp; local pros —</text>
+    <text x="82" y="278" font-size="25" font-weight="500" fill="#dbeafe" opacity="0.92">designed, hosted, and billed without the busywork.</text>
+  </g>
+</svg>
